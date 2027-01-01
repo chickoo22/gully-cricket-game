@@ -1,0 +1,32 @@
+{
+ "name": "Ek Tappa: gully cricket",
+ "short_name": "Ek Tappa",
+ "description": "Bat and bowl in a narrow Indian lane. One tap, one hand is out, and so is aunty's balcony. A free 3D gully cricket game for phone and laptop, no download.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "fullscreen",
+ "background_color": "#20282a",
+ "theme_color": "#20282a",
+ "categories": [
+  "games",
+  "sports"
+ ],
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-mask.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

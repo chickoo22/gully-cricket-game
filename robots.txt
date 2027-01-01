@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://chickoo22.github.io/gully-cricket-game/sitemap.xml
